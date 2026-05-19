@@ -80,7 +80,7 @@ learning-path-recommender/
 Create `backend/.env`:
 
 ```env
-PORT=5000
+PORT=5001
 NEO4J_URI=neo4j+s://your-database.databases.neo4j.io
 NEO4J_USERNAME=neo4j
 NEO4J_PASSWORD=your_password
@@ -123,13 +123,13 @@ powershell -ExecutionPolicy Bypass -File .\start-frontend.ps1
 Backend:
 
 ```txt
-http://localhost:5000
+http://localhost:5001
 ```
 
 Frontend:
 
 ```txt
-http://127.0.0.1:5173
+http://127.0.0.1:3000
 ```
 
 ## 7. Core API Endpoints
