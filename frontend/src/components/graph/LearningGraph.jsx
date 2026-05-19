@@ -82,10 +82,16 @@ function LearningGraph({
             elements={elements}
             style={{ width: "100%", height: "520px" }}
             layout={{
-              name: "breadthfirst",
+              name: "cose",
               directed: true,
-              padding: 35,
-              spacingFactor: 1.25,
+              padding: 50,
+              nodeDimensionsIncludeLabels: true,
+              nodeRepulsion: () => 400000,
+              idealEdgeLength: () => 100,
+              edgeElasticity: () => 100,
+              nestingFactor: 5,
+              gravity: 250,
+              numIter: 1000
             }}
             stylesheet={[
               {
